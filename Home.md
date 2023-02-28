@@ -1,6 +1,6 @@
 ## Implement the IOYK-EZ.cs into your Visual Studio C# Project.
 
-## Then you can call,
+# Then you can call,
 
 ### `Ez.Run.Encrypt("YourFile","NewFile");`
 
